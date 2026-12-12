@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulhanan-ai.github.io/link-checker/sitemap.xml
