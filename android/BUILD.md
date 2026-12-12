@@ -7,7 +7,7 @@ fully offline on the phone. Web links and WhatsApp share links open in the
 user's own browser or WhatsApp app instead of inside the WebView.
 
 - Package: `com.abdulhanan.linkchecker`
-- Version: 1.0 (versionCode 1)
+- Version: 1.1 (versionCode 2)
 - Minimum Android: 7.0 (API 24), target API 34
 - Permissions: none. The tool itself needs no internet.
 
